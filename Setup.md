@@ -2,7 +2,7 @@
 
 ## The script and its controls
 
-On your rover, place a prgrammable block, and copy the script into it using the Edit button. Make sure that the programmable block is enabled; it should display the version number in the output area on the right.
+On your rover, place a prgrammable block, and copy the script into it using the Edit button. Make sure that the programmable block is enabled; it should display the version number in the output area on the right. It's a good idea to name the Programmable Block so that you can find it; you will need to find it again later on this page.
 
 To use the script, you will need at least one screen, and one set of inputs. These can be any sort of screen that you prefer For example:
 
@@ -13,6 +13,8 @@ To use the script, you will need at least one screen, and one set of inputs. The
 **Button controls**
 
 ![Button controls example](images/Button_controls.png)
+
+** Screens
 
 To set a screen up, find its block in the K menu, and click Custom Data. Insert the following (placing it after the end if there is already other data there):
 
@@ -25,7 +27,17 @@ This tells trailer manager that you wish to display its menu on the first screen
 
  0. Top Center Screen
  1. Top Left Screen
- 2. Top RIght Screen
+ 2. Top Right Screen
  3. Keyboard
 
 ![Cockpit screenshot](images/Cockpit_Screens.png)
+
+** Inputs
+
+Your inputs can either be cockpit toolbars or buttons. Both are set up the same way, and to use the script you will need as a bare minimum three buttons or three toolbar slots to be configured.
+
+To configure a toolbar slot, use the G menu, and search for the Programmable Block on which you installed Trailer Manager. Click the programmable block to install an action in the next available slot, or drag it to the desired slot. A menu will pop up; select `Run` as shown:
+![Select Run from the menu](images/PB_Run.png)
+
+It should prompt you to type in an argument. On the first, type `up`. Set up a second slot, and this time type `down`. A third one, and type `apply`.
+![Typing "up" into the argument prompt](Arg_up.png)
