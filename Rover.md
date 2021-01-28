@@ -65,7 +65,7 @@ Using `down` and `apply` (as configured previously) move down the main menu scre
 
 The two options are disabled, and show a red icon.
 
-Again using `up` and `apply`, these settings can be toggled. They are enabled when they show green.
+Again using `down` and `apply`, these settings can be toggled. They are enabled when they show green.
 
 ![Default configuration](images/Settings_changed.png)
 
