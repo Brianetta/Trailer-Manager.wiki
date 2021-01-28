@@ -37,7 +37,9 @@ This tells trailer manager that you wish to display its menu on the first screen
 Your inputs can either be cockpit toolbars or buttons. Both are set up the same way, and to use the script you will need as a bare minimum three buttons or three toolbar slots to be configured.
 
 To configure a toolbar slot, use the G menu, and search for the Programmable Block on which you installed Trailer Manager. Click the programmable block to install an action in the next available slot, or drag it to the desired slot. A menu will pop up; select `Run` as shown:
+
 ![Select Run from the menu](images/PB_Run.png)
 
 It should prompt you to type in an argument. On the first, type `up`. Set up a second slot, and this time type `down`. A third one, and type `apply`.
-![Typing "up" into the argument prompt](Arg_up.png)
+
+![Typing "up" into the argument prompt](images/Arg_up.png)
