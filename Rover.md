@@ -12,7 +12,7 @@ This hinge is more fancy. There's no camera, but there are buttons here so that 
 
 ![Second example trailer hitch](images/A_trailer_hitch_2.png)
 
-These will be lining up with a trailer hitch tha tlooks like this one, pictured looking back from the rover.
+These will be lining up with a trailer hitch that looks like this one, pictured looking at the back of the rover.
 
 ![Example coupling](images/Coupling.png)
 
