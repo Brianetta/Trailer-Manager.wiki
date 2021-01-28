@@ -32,6 +32,27 @@ This tells trailer manager that you wish to display its menu on the first screen
 
 ![Cockpit screenshot](images/Cockpit_Screens.png)
 
+Depending on the screen you have chosen, the text might be too large. The script was written for the scaling on transparent LCDs and large text panels, and some screens have a much lower resolution. To correct this, you can add a `scale` value to the Custom Data:
+
+```ini
+[trailer]
+display=2
+scale=0.67
+```
+
+This would set the menu up on the third screen of a cockpit, and reduce the text size by a third. The scale is a multiplier, which sizes of the elements on the screen are multiplied by.
+
+You can also change the colour of the orange highlights on the display, by setting `color` to an HTML style hexadecimal value.
+
+
+```ini
+[trailer]
+display=0
+color=006700
+```
+
+This would set the screen's highlight colour to a deep green.
+
 ## Inputs
 
 Your inputs can either be cockpit toolbars or buttons. Both are set up the same way, and to use the script you will need as a bare minimum three buttons or three toolbar slots to be configured.
