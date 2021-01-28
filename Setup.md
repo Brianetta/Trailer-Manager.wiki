@@ -14,7 +14,7 @@ To use the script, you will need at least one screen, and one set of inputs. The
 
 ![Button controls example](images/Button_controls.png)
 
-** Screens
+## Screens
 
 To set a screen up, find its block in the K menu, and click Custom Data. Insert the following (placing it after the end if there is already other data there):
 
@@ -32,7 +32,7 @@ This tells trailer manager that you wish to display its menu on the first screen
 
 ![Cockpit screenshot](images/Cockpit_Screens.png)
 
-** Inputs
+## Inputs
 
 Your inputs can either be cockpit toolbars or buttons. Both are set up the same way, and to use the script you will need as a bare minimum three buttons or three toolbar slots to be configured.
 
