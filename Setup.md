@@ -1,4 +1,4 @@
-# Setting up your trailers
+# Setting up your script
 
 ## The script and its controls
 
