@@ -12,4 +12,4 @@ Cockpit controls
 
 Button controls
 
-![Button contros example](images/Button_controls.png
+![Button controls example](images/Button_controls.png)
