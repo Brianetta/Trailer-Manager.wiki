@@ -18,7 +18,7 @@ These will be lining up with a trailer hitch that looks like this one, pictured 
 
 ![Example coupling](images/Coupling.png)
 
-The hinge that you have put at the rear of the truck will work fine as it is if there's a properly configured trailer coupled to it, but often there won't be. So that the script always knows which hinge on your rover it's supposed to be watchign for trailers to be coupled to, add the following to the end of the hinge's Custom Data using the K menu:
+The hinge that you have put at the rear of the truck will work fine as it is if there's a properly configured trailer coupled to it, but often there won't be. To let the script always know which hinge on your rover it's supposed to be watching for trailers to be coupled to, add the following to the end of the hinge's Custom Data using the K menu:
 
 ```ini
 [trailer]
