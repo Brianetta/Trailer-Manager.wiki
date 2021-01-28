@@ -1,3 +1,3 @@
 [Home](Home)
 
-- [Setup](Setup)
+- [Setting up the script](Setup)
