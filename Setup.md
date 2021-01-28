@@ -43,3 +43,5 @@ To configure a toolbar slot, use the G menu, and search for the Programmable Blo
 It should prompt you to type in an argument. On the first, type `up`. Set up a second slot, and this time type `down`. A third one, and type `apply`.
 
 ![Typing "up" into the argument prompt](images/Arg_up.png)
+
+You can now use these keys to move the highlighted selection bar up and down the screen, and to choose the highlighted menu item, which will either open a sub-menu or operate a function. If you don't wish to use the up key many times to return to a previous menu screen, you can configure a fourth run action, with the argument `back`. This will take you back to the previous menu, or if you are at the first menu, to the top of the menu list.
