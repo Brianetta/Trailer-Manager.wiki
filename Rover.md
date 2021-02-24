@@ -2,7 +2,7 @@
 
 If you followed the guide in [Setting up the script](Setup), your rover should already have a programmable block, a display and some means of controlling it. The only thing remaining is to set up the rover's trailer hitch, and to set up your default options. The examples pictured here are all small grid, but large grid works just the same.
 
-***Please note*, this script uses grid identities ("subgrids") to work out what a trailer is. Unfortunately, this means that your trailer hitch must be on the same rigid grid as the programmable block.**
+***Please note*, this script uses grid identities ("subgrids") to work out what a [trailer](Trailer) is. Unfortunately, this means that your trailer hitch must be on the same rigid grid as the programmable block.**
 
 At its most basic, the rover's trailer hitch is just a hinge at the back of the vehicle, aligned such that your trailer can be aligned with it and attached using a hinge head.
 
