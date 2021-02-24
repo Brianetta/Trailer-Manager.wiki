@@ -23,7 +23,7 @@ To set a screen up, find its block in the K menu, and click Custom Data. Insert 
 display=0
 ```
 
-This tells trailer manager that you wish to display its menu on the first screen on this block. Many blocks have just one screen, like all the text panels and LCDs. Some have more than one, such as programmable blocks, cockpits and projector consoles. The screens are always numbered starting from 0, and the order is the same as the order that the screens appear in that block's menu. For example, in this cockpit, the screens are numbered as follows:
+This tells Trailer Manager that you wish to display its menu on the first screen on this block. Many blocks have just one screen, like all the text panels and LCDs. Some have more than one, such as programmable blocks, cockpits and projector consoles. The screens are always numbered starting from 0, and the order is the same as the order that the screens appear in that block's menu. For example, in this cockpit, the screens are numbered as follows:
 
  0. Top Center Screen
  1. Top Left Screen
