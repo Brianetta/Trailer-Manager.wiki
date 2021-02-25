@@ -2,7 +2,9 @@
 
 ## The bare minimum
 
-Trailer Manager considers a trailer to be a single grid, that is connected to either another trailer, or the [rover](Rover) itself, by means of a coupling. A coupling is a grid with two hinge heads or rotor heads. This is the recommended configuration, of two hinge heads attached to each other at 90° angles (as seen from the trailer, facing forwards).
+Trailer Manager considers a trailer to be a **single grid**. All functional blocks that Trailer Manager will provide access to must be on the trailer's grid; they cannot be mounted on pistons, rotors of hinges and still constitute a part of the trailer.
+
+That trailer is connected to either another trailer, or the [rover](Rover) itself, by means of a coupling. A coupling is a grid with two hinge heads or rotor heads. This is the recommended configuration, of two hinge heads attached to each other at 90° angles (as seen from the trailer, facing forwards).
 
 ![Example coupling](images/Coupling.png)
 
@@ -99,3 +101,14 @@ task=Ore Detector On/Off
 ```
 
 ![Ore Detector Trailer](images/Ore_Detector_Trailer.png)
+
+## Adding a hitch for towing further trailers
+
+By adding a hinge to the back of your trailer, you can couple further trailers to it. This hinge's attach/detach feature is the mechanism by which Trailer Manager will couple or uncouple further trailers.
+
+This hinge can be identified by adding the following to its Custom Data:
+
+```ini
+[trailer]
+front=false
+```
