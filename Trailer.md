@@ -66,14 +66,14 @@ To configure a deployment timer, add this to its Custom Data:
 
 ```ini
 [trailer]
-task=deploy
+task=stow
 ```
 
 *or*
 
 ```ini
 [trailer]
-task=unpack
+task=pack
 ```
 
 (the two are identical in effect).
